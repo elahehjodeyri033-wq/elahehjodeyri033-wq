@@ -24,9 +24,9 @@
 
 ## 📚 CURRENTLY LEARNING
 
-- Python
-- Linux
-- Git & GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,linux,git,github" />
+</p>
 
 ## 🌐 LANGUAGES
 
