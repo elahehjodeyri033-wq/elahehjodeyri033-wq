@@ -1,12 +1,43 @@
+
 <h1 align="center">ELAHEH</h1>
 
-<h3 align="center">CYBERSECURITY | ETHICAL HACKING | CODING</h3>
+<h3 align="center">THINK BEYOND LIMITS.</h3>
 
 <p align="center">
-  Exploring the world of cybersecurity, ethical hacking,
-  penetration testing and programming.
+  Cybersecurity Enthusiast | Ethical Hacking | Coding
 </p>
 
+---
+
+## 👾 ABOUT ME
+
+- Interested in Cybersecurity
+- Passionate about Ethical Hacking
+- Interested in Penetration Testing
+- Love Coding and Technology
+
+## 🛡️ MY INTERESTS
+
+- Cybersecurity
+- Ethical Hacking
+- Penetration Testing
+
+## 📚 CURRENTLY LEARNING
+
+- Python
+- Linux
+- Git & GitHub
+
+## 🌐 LANGUAGES
+
+- English — Fluent
+
+## 🎯 MY GOAL
+
+Becoming a Cybersecurity Specialist and Ethical Hacker.
+
+---
+
 <p align="center">
-  Learning • Exploring • Building
+  <b>LEARN • EXPLORE • EVOLVE</b>
 </p>
